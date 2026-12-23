@@ -26,7 +26,8 @@ Technologies Used
 - Course labs: Python, Google Colab, Pandas, Pydantic, and the Qwen tokenizer.
   
 Live Demo & Screenshots
-https://norah-21.github.io/Arena-Area-Hub-Sports-Booking-Assistant_SDAIA_Academy/
+https://arena-area-hub-preview.dthrpz47kw.chatgpt.site/
+<img width="3824" height="2117" alt="CDF0DECF-DED2-435E-856D-C84A8BB35C2B" src="https://github.com/user-attachments/assets/5e0a0057-53b8-4632-bd0b-f60c25ed6235" />
 
 Future Improvements
 - Integrate an LLM.
