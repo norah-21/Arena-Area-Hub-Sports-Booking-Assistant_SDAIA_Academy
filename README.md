@@ -3,6 +3,7 @@ A bilingual sports booking platform integrating a conversational assistant, inte
 
 
 Project Overview
+
 Arena Area Hub is an interactive bilingual prototype for booking football, padel, and tennis courts, developed as part of an AI Agent Building course. It combines a responsive booking interface, a rule-based conversational assistant, and hybrid information retrieval to help visitors explore court availability, prices, packages, facilities, parking, and refund policies.
 
 Key Features
@@ -21,16 +22,19 @@ Results & Evaluation
 These results measure reference retrieval on the small demonstration set, not general model accuracy.
 
 Technologies Used
+
 - Website: HTML, CSS, JavaScript, and browser Local Storage.
 - Retrieval: BM25, TF-IDF vectors, cosine similarity, and Reciprocal Rank Fusion.
 - Course labs: Python, Google Colab, Pandas, Pydantic, and the Qwen tokenizer.
   
 Live Demo & Screenshots
+
 https://norah-21.github.io/Arena-Area-Hub-Sports-Booking-Assistant_SDAIA_Academy/
 
 <img width="3824" height="2117" alt="CDF0DECF-DED2-435E-856D-C84A8BB35C2B" src="https://github.com/user-attachments/assets/5e0a0057-53b8-4632-bd0b-f60c25ed6235" />
 
-Future Improvements
+Future Improvements:
+
 - Integrate an LLM.
 - Improve multilingual retrieval.
 - Enable real-time bookings and payments.
