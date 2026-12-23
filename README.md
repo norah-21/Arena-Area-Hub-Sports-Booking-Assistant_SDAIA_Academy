@@ -17,7 +17,7 @@ System WorkFlow
 <img width="1012" height="1360" alt="image" src="https://github.com/user-attachments/assets/f68eb912-9e95-450d-90b2-1f86282cb0db" />
 
 Results & Evaluation
-<img width="1400" height="680" alt="Arena-Retrieval-Evaluation" src="https://github.com/user-attachments/assets/4d0f4e29-0cb1-48e3-8bd3-050b851462c4" />
+<img width="1772" height="707" alt="Image 23-12-2026 at 11 56 AM" src="https://github.com/user-attachments/assets/e8163923-b9bc-4b1b-aea4-20cbdfb8897f" />
 
 These results measure reference retrieval on the small demonstration set, not general model accuracy.
 
